@@ -1,0 +1,14 @@
+.next/
+out/
+node_modules/
+.env.local
+.env*.local
+*.db
+
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Claude Code skill file — contains deployment-specific details, not for public repo
+SKILL.md
