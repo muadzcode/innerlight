@@ -12,3 +12,13 @@ Thumbs.db
 
 # Claude Code skill file — contains deployment-specific details, not for public repo
 SKILL.md
+
+# OpenNext
+.open-next
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+
+!.env.example
